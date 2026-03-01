@@ -1,0 +1,15 @@
+langchain
+langchain-openai
+langchain-community
+langchain-core
+langchain-text-splitters
+faiss-cpu
+openai
+pandas
+numpy
+matplotlib
+gradio
+fastapi
+uvicorn
+python-dotenv
+
